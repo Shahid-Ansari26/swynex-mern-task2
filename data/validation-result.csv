@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,400 Bad Request,400 Bad Request,PASS,Picture
+T02,Missing or empty input,400 Bad Request,400 Bad Request,PASS,Picture
+T03,Constraint violation,400 Bad Request,400 Bad Request,PASS,Picture
+T04,Missing API key,401 Unauthorized,401 Unauthorized,PASS,Picture
+T05,Valid API key,201 Created,"	201 Created",PASS,Picture
